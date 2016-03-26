@@ -2,6 +2,8 @@
 
 Esta é uma biblioteca flexível para utilização de HMAC em PHP. A personalização do algoritmo é simples, assim como sua utilização.
 
+Veja também como utiliza-la para autenticação de cliente/servidor em API's HTTP: [rb-sphinx-hmac-zf2](https://github.com/reinaldoborges/rb-sphinx-hmac-zf2)
+
 ## Estrutura
 
 Um objeto HMAC() recebe (em sua construção) os seguintes elementos:
